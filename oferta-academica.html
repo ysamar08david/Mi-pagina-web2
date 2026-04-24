@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oferta Académica - ITLA</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #ed73e5;">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="ITLA" height="50" />
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-fill"></i> Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="quienes-somos.html">Quiénes Somos</a></li>
+          <li class="nav-item"><a class="nav-link active" href="oferta-academica.html">Oferta Académica</a></li>
+          <li class="nav-item"><a class="nav-link" href="cafe-digital.html">Café Digital</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-warning text-dark px-3 ms-2 fw-bold" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Breadcrumb -->
+  <div class="bg-light py-2 border-bottom">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-0 small">
+          <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Inicio</a></li>
+          <li class="breadcrumb-item active">Oferta Académica</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <div class="py-5 text-white" style="background: linear-gradient(135deg, #d236d0, #f49bf0);">
+    <div class="container">
+      <h1 class="display-5 fw-bold"><i class="bi bi-mortarboard me-2"></i>Oferta Académica</h1>
+      <p class="lead mb-0">Programas de Técnico Superior en Tecnología</p>
+    </div>
+  </div>
+
+  <!-- Filtros -->
+  <div class="bg-white border-bottom py-3">
+    <div class="container">
+      <div class="d-flex flex-wrap gap-2 align-items-center">
+        <span class="fw-semibold me-2">Filtrar por área:</span>
+        <button class="btn btn-primary btn-sm active" onclick="filterCards('all', this)">Todos</button>
+        <button class="btn btn-outline-primary btn-sm" onclick="filterCards('sistemas', this)">Sistemas</button>
+        <button class="btn btn-outline-success btn-sm" onclick="filterCards('redes', this)">Redes</button>
+        <button class="btn btn-outline-warning btn-sm" onclick="filterCards('diseño', this)">Diseño</button>
+        <button class="btn btn-outline-danger btn-sm" onclick="filterCards('seguridad', this)">Seguridad</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carreras -->
+  <div class="container my-5">
+    <div class="row g-4" id="carrerasGrid">
+
+      <div class="col-md-6 col-lg-4 carrera-item sistemas">
+        <div class="card h-100 border-0 shadow-sm">
+          <img src="https://itla.edu.do/wp-content/uploads/2025/03/Inteligencia-Artificial.avif" class="card-img-top" style="height:180px;object-fit:cover;" alt="IA" />
+          <div class="card-body">
+            <span class="badge bg-primary mb-2">Nuevo</span>
+            <h5 class="card-title fw-bold">Tecnólogo en Inteligencia Artificial</h5>
+            <p class="card-text text-muted small">Aprende machine learning, deep learning, procesamiento de lenguaje natural y visión computacional.</p>
+            <div class="d-flex gap-2 flex-wrap mb-3">
+              <span class="badge bg-light text-dark border"><i class="bi bi-clock me-1"></i>3 años</span>
+              <span class="badge bg-light text-dark border"><i class="bi bi-calendar me-1"></i>Semestral</span>
+            </div>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0">
+            <a href="https://itla.edu.do/tecnologo-en-inteligencia-artificial/" class="btn btn-primary btn-sm w-100">Ver Pensum <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 carrera-item seguridad">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="d-flex align-items-center justify-content-center bg-dark" style="height:180px;">
+            <i class="bi bi-shield-lock text-danger" style="font-size:5rem;"></i>
+          </div>
+          <div class="card-body">
+            <span class="badge bg-danger mb-2">Nuevo</span>
+            <h5 class="card-title fw-bold">Tecnólogo en Ciberseguridad</h5>
+            <p class="card-text text-muted small">Protege sistemas, redes e infraestructura digital. Disponible en modalidad semipresencial.</p>
+            <div class="d-flex gap-2 flex-wrap mb-3">
+              <span class="badge bg-light text-dark border"><i class="bi bi-clock me-1"></i>3 años</span>
+              <span class="badge bg-light text-dark border"><i class="bi bi-geo me-1"></i>Semipresencial</span>
+            </div>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0">
+            <a href="https://itla.edu.do/tecnologo-en-ciberseguridad/" class="btn btn-danger btn-sm w-100">Ver Pensum <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 carrera-item sistemas">
+        <div class="card h-100 border-0 shadow-sm">
+          <img src="https://itla.edu.do/wp-content/uploads/2025/03/simulaciones-de-video-juegos.jpg" class="card-img-top" style="height:180px;object-fit:cover;" alt="Videojuegos" />
+          <div class="card-body">
+            <span class="badge bg-warning text-dark mb-2">Nuevo</span>
+            <h5 class="card-title fw-bold">Tecnólogo en Simulaciones y Videojuegos</h5>
+            <p class="card-text text-muted small">Diseña y desarrolla videojuegos y simulaciones interactivas con motores como Unity y Unreal Engine.</p>
+            <div class="d-flex gap-2 flex-wrap mb-3">
+              <span class="badge bg-light text-dark border"><i class="bi bi-clock me-1"></i>3 años</span>
+              <span class="badge bg-light text-dark border"><i class="bi bi-calendar me-1"></i>Semestral</span>
+            </div>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0">
+            <a href="https://itla.edu.do/tecnologo-en-simulaciones-interactivas-y-videojuegos/" class="btn btn-warning btn-sm w-100">Ver Pensum <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 carrera-item redes">
+        <div class="card h-100 border-0 shadow-sm">
+          <img src="https://itla.edu.do/wp-content/uploads/2025/03/torres-telecomunicaciones.jpg" class="card-img-top" style="height:180px;object-fit:cover;" alt="Telecomunicaciones" />
+          <div class="card-body">
+            <span class="badge bg-success mb-2">Nuevo</span>
+            <h5 class="card-title fw-bold">Tecnólogo en Telecomunicaciones</h5>
+            <p class="card-text text-muted small">Domina redes inalámbricas, fibra óptica, 5G y sistemas de comunicación modernos.</p>
+            <div class="d-flex gap-2 flex-wrap mb-3">
+              <span class="badge bg-light text-dark border"><i class="bi bi-clock me-1"></i>3 años</span>
+              <span class="badge bg-light text-dark border"><i class="bi bi-calendar me-1"></i>Semestral</span>
+            </div>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0">
+            <a href="https://itla.edu.do/tecnologo-en-telecomunicaciones/" class="btn btn-success btn-sm w-100">Ver Pensum <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 carrera-item sistemas">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="d-flex align-items-center justify-content-center bg-info" style="height:180px;">
+            <i class="bi bi-code-slash text-white" style="font-size:5rem;"></i>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Tecnólogo en Desarrollo de Software</h5>
+            <p class="card-text text-muted small">Aprende programación web, móvil y bases de datos con los lenguajes más demandados del mercado.</p>
+            <div class="d-flex gap-2 flex-wrap mb-3">
+              <span class="badge bg-light text-dark border"><i class="bi bi-clock me-1"></i>3 años</span>
+              <span class="badge bg-light text-dark border"><i class="bi bi-calendar me-1"></i>Semestral</span>
+            </div>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0">
+            <a href="https://itla.edu.do/tecnico-superior/" class="btn btn-info btn-sm w-100 text-white">Ver Pensum <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 carrera-item diseño">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="d-flex align-items-center justify-content-center" style="height:180px;background:linear-gradient(135deg,#ca35da,#f19af1);">
+            <i class="bi bi-palette text-white" style="font-size:5rem;"></i>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Tecnólogo en Diseño Gráfico Digital</h5>
+            <p class="card-text text-muted small">Diseño visual, branding, UI/UX, motion graphics y producción multimedia para medios digitales.</p>
+            <div class="d-flex gap-2 flex-wrap mb-3">
+              <span class="badge bg-light text-dark border"><i class="bi bi-clock me-1"></i>3 años</span>
+              <span class="badge bg-light text-dark border"><i class="bi bi-calendar me-1"></i>Semestral</span>
+            </div>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0">
+            <a href="https://itla.edu.do/tecnico-superior/" class="btn btn-outline-secondary btn-sm w-100">Ver Pensum <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CTA inscripcion -->
+  <div class="py-5 text-white text-center" style="background:#d46cdd;">
+    <div class="container">
+      <h3 class="fw-bold">¿Listo para inscribirte? 🎓</h3>
+      <p class="mb-4">El proceso de admisión es fácil y completamente en línea.</p>
+      <a href="https://sigeiacademico.itla.edu.do/account/login" class="btn btn-warning btn-lg fw-bold px-5">Inscríbete Ahora</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-white pt-5 pb-3" style="background-color: #b32daa;">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="ITLA" height="55" class="mb-3" />
+          <p class="small text-white-50">Instituto Tecnológico de Las Américas</p>
+        </div>
+        <div class="col-md-6">
+          <h6 class="text-warning fw-bold mb-3">Contacto</h6>
+          <p class="text-white-50 small">
+            <i class="bi bi-geo-alt-fill me-1"></i> Autopista Las Américas, Km. 27, La Caleta, Boca Chica 11606, R.D.<br>
+            <i class="bi bi-telephone-fill me-1"></i> (809)-738-4852<br>
+            <i class="bi bi-telephone-fill me-1"></i> (809)-793-2557
+          </p>
+        </div>
+      </div>
+      <hr class="border-secondary" />
+      <p class="text-center text-white-50 small mb-0">© 2025 ITLA — Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function filterCards(category, btn) {
+      // quitar active de todos los botones
+      document.querySelectorAll('.btn[onclick]').forEach(b => {
+        b.classList.remove('active', 'btn-primary','btn-success','btn-warning','btn-danger');
+        b.classList.add('btn-outline-primary');
+      });
+
+      const cards = document.querySelectorAll('.carrera-item');
+      cards.forEach(card => {
+        if (category === 'all' || card.classList.contains(category)) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>
